@@ -1,0 +1,15 @@
+# --- GitHub upload exclusions ---
+.env
+recordings/
+*.avi
+__pycache__/
+venv/
+.venv/
+**/local.properties
+**/ephemeral/
+**/build/
+**/.dart_tool/
+**/.idea/
+*.iml
+**/.kotlin/
+**/.gradle/

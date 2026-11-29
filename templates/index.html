@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gesture Doodle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+<div class="card">
+
+<h1>✋ Gesture Doodle</h1>
+<h4>Draw in Air using Hand Gestures</h4>
+
+<div class="instructions">
+<b>🎮 Instructions</b>
+☝ Index finger → Draw<br>
+🎨 Touch color image → Change color<br>
+🧽 Touch eraser → Erase<br>
+❌ Q → Close camera<br>
+🧹 C → Clear all<br>
+🔍 R → Recognize / Caption
+</div>
+
+<form method="POST" action="/start" onsubmit="showLoading()">
+<button class="start-btn">▶ Start Gesture Doodle</button>
+</form>
+
+<div class="info" id="info">{{ info }}</div>
+
+<footer>Built with Flask • OpenCV • MediaPipe</footer>
+
+</div>
+</div>
+
+</body>
+</html>
